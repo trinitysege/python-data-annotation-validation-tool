@@ -156,3 +156,14 @@ The keyword matcher cannot reliably understand context, sarcasm, negation or amb
 ## License
 
 This project is provided under the MIT License. Replace `Your Name` in `LICENSE` and `pyproject.toml` before publishing if you want your own name shown as the author.
+
+## Interactive browser demo
+
+Run the Streamlit review studio in a browser. It loads sample or uploaded CSV records, shows keyword-rule suggestions, lets a reviewer choose labels, displays validation flags and exports reviewed annotations.
+
+```bash
+python -m pip install -r requirements.txt
+streamlit run app.py
+```
+
+Open the local URL shown in the terminal (usually http://localhost:8501). Upload a CSV with `record_id`, `text` and `label` columns or use bundled sample data. This is a local demo, not a hosted production service.
