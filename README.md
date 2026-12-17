@@ -166,4 +166,18 @@ python -m pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Open the local URL shown in the terminal (usually http://localhost:8501). Upload a CSV with `record_id`, `text` and `label` columns or use bundled sample data. This is a local demo, not a hosted production service.
+Open the local URL shown in the terminal (usually http://localhost:8501). Upload a CSV with `record_id`, `text` and `label` columns or use bundled sample data. The app can be hosted publicly on Streamlit Community Cloud after the repository owner completes the one-time deployment authorization.
+
+
+## Public browser deployment (Streamlit Community Cloud)
+
+[![Deploy to Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=trinitysege%2Fpython-data-annotation-validation-tool&branch=main&mainModule=app.py)
+
+**Deployment configuration**
+
+- Repository: `trinitysege/python-data-annotation-validation-tool`
+- Branch: `main`
+- App entry point: `app.py`
+- Dependencies: `requirements.txt`
+
+Select **Deploy** using the button above, sign in to Streamlit Community Cloud, authorize GitHub access if requested, and wait for the app health check to complete. Streamlit will assign the public app URL. Add that verified URL to this README's demo link once deployment succeeds. The button starts deployment; it is not itself a live demo URL.
