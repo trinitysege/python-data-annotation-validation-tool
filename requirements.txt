@@ -1,2 +1,2 @@
-# This project uses only the Python standard library. No third-party packages are required.
-streamlit>=1.35
+streamlit>=1.35,<2
+pandas>=2.0,<3
