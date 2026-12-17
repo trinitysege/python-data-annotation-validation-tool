@@ -1,0 +1,77 @@
+{
+  "default_label": "other",
+  "labels": [
+    {
+      "name": "billing",
+      "description": "Payments, invoices, subscriptions, charges, refunds and pricing.",
+      "keywords": [
+        "payment",
+        "paid",
+        "invoice",
+        "charged",
+        "charge",
+        "refund",
+        "subscription",
+        "receipt",
+        "billing",
+        "price",
+        "pricing"
+      ]
+    },
+    {
+      "name": "technical_support",
+      "description": "Technical faults, errors, crashes, installation and performance problems.",
+      "keywords": [
+        "error",
+        "bug",
+        "crash",
+        "crashes",
+        "not working",
+        "failed",
+        "failure",
+        "broken",
+        "freezes",
+        "freeze",
+        "slow",
+        "install",
+        "installation",
+        "update"
+      ]
+    },
+    {
+      "name": "account_access",
+      "description": "Login, sign-in, password, account lock and verification problems.",
+      "keywords": [
+        "login",
+        "log in",
+        "sign in",
+        "password",
+        "locked out",
+        "reset password",
+        "two-factor",
+        "verification code"
+      ]
+    },
+    {
+      "name": "general_feedback",
+      "description": "Opinions, compliments, suggestions and feature requests.",
+      "keywords": [
+        "love",
+        "great",
+        "excellent",
+        "suggestion",
+        "feedback",
+        "feature request",
+        "wish",
+        "improve",
+        "please add",
+        "recommend"
+      ]
+    },
+    {
+      "name": "other",
+      "description": "Messages that do not clearly match another configured category.",
+      "keywords": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-data-annotation-validation-tool"
+version = "1.0.0"
+description = "A rule-based text annotation and data quality validation demonstration."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Your Name" }]
+dependencies = []
+
+[tool.setuptools]
+packages = ["annotation_tool"]

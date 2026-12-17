@@ -1,0 +1,6 @@
+record_id,text,label
+C001,"I was charged twice for my monthly subscription.",billing
+C002,"The application crashes whenever I upload a photo.",technical_support
+C003,"I cannot log in after resetting my password.",account_access
+C004,"Your latest update is excellent and easy to use.",general_feedback
+C005,"I would like to know where I can find my order details.",

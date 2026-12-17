@@ -1,0 +1,11 @@
+{
+  "required_columns": ["record_id", "text", "label"],
+  "min_text_length": 5,
+  "max_text_length": 2000,
+  "require_unique_record_ids": true,
+  "trim_whitespace_for_validation": true,
+  "review_policy": {
+    "rule_based_suggestions_require_human_review": true,
+    "invalid_rows_must_be_corrected_before_approval": true
+  }
+}

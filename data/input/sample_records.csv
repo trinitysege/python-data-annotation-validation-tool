@@ -1,0 +1,13 @@
+record_id,text,label
+R001,"I was charged twice for my monthly subscription.",billing
+R002,"The application crashes whenever I upload a photo.",
+R003,"I cannot log in after resetting my password.",account_access
+R004,"Your latest update is excellent and easy to use.",general_feedback
+R005,"Please add an option to export reports as PDF.",
+R006,"The invoice does not show my last payment.",billing
+R007,"The app freezes on startup.",
+R008,"How can I change my email address?",account_access
+R009,"", 
+R010,"I need help with my order.",orders
+R011,"The app is very slow when opening the dashboard.",
+R011,"I received a receipt for a payment I did not make.",
