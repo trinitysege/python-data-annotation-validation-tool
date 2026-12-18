@@ -1,5 +1,8 @@
 # Python Data Annotation and Validation Tool
 
+
+> **Employer portfolio:** [View the complete 12-project AI & Data Portfolio](https://github.com/trinitysege/python-data-annotation-validation-tool/blob/main/EMPLOYER_PORTFOLIO.md) — a role-based directory linking every live demonstration to its source repository.
+
 A small Python project demonstrating a repeatable text-annotation and data-quality workflow. It reads text records from a CSV file, suggests categories using configurable keyword rules, checks records against annotation guidelines, and generates review reports.
 
 > **Important:** This is a rule-based demonstration, not a trained AI or machine-learning model. Every rule-based suggestion is marked `needs_review` and should be checked by a human before being treated as a correct annotation.
