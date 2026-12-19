@@ -4,7 +4,7 @@
 
 [GitHub profile](https://github.com/trinitysege) · [Browse all public repositories](https://github.com/trinitysege?tab=repositories)
 
-My professional focus is building practical tools and repeatable workflows for reliable AI and data operations: annotation quality, AI response evaluation, search relevance, transcript QA and review automation.
+My professional focus is AI data quality, annotation QA and AI/search evaluation. Python tooling is the implementation layer: I turn review guidelines into measurable checks, reproducible workflows and auditable quality signals.
 
 ## Flagship platform: SignalBench
 
@@ -14,7 +14,7 @@ My professional focus is building practical tools and repeatable workflows for r
 - [View its actual desktop screenshot](https://github.com/trinitysege/SignalBench/blob/main/docs/screenshots/signalbench-desktop.webp)
 - [Inspect architecture and employer demo guide](https://github.com/trinitysege/SignalBench/tree/main/docs)
 
-SignalBench is the integrated centrepiece; the **12 specialist projects below** provide focused demonstrations of the component workflows, use cases and role-specific skills.
+SignalBench is the integrated centrepiece; the **12 specialist projects below** are supporting case studies that demonstrate individual workflows and role-specific skills. The flagship now also includes Cohen's and Fleiss' kappa, Wilson intervals, detailed classification reports, a Naive Bayes-versus-majority benchmark, dataset fingerprints, immutable versions and a SQLite experiment registry. See its [benchmark protocol](https://github.com/trinitysege/SignalBench/blob/main/docs/BENCHMARK_PROTOCOL.md).
 
 The applications are designed to make the work inspectable: open a live demo, try a sample task, inspect the output, and then review the source code, tests and project documentation.
 
@@ -112,3 +112,13 @@ These scope boundaries are included so reviewers can assess the work accurately.
 **GitHub:** [github.com/trinitysege](https://github.com/trinitysege)
 
 For an employer or reviewer, the best starting point is to choose a role in the [role-to-project map](#role-to-project-map), open the corresponding demonstration, and then inspect the linked repository.
+
+
+## Independent research and environmental data projects
+
+These projects are intentionally separate from the AI data-quality and evaluation portfolio. They demonstrate a different research interest and should be considered for roles in environmental data, meteorology, scientific software or precision agriculture.
+
+- [OAU-MAT](https://github.com/trinitysege/OAU-MAT) — meteorological data repository prototype for organising and preserving weather-station observations. The repository describes a software prototype; it does not claim an operational live station network.
+- [AI-MET](https://github.com/trinitysege/AI-MET) — early research and engineering initiative exploring micrometeorological observations, land–atmosphere exchange and precision-agriculture intelligence. Its proposed scope is subject to scientific and technical feasibility review.
+
+These initiatives are independent of SignalBench and are not counted among the 12 specialist AI/data workflow projects.
