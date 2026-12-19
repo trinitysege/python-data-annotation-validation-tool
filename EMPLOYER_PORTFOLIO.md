@@ -1,14 +1,24 @@
-# AI & Data Work Portfolio
+# AI Data Quality & Evaluation Portfolio
 
-**Segun Oyeyiola | Practical AI Operations, Data Quality, Evaluation, Automation, Analytics and ML Projects**
+**Segun Oyeyiola | AI Evaluation · Annotation QA · Python Tooling · Human-in-the-Loop Quality**
 
 [GitHub profile](https://github.com/trinitysege) · [Browse all public repositories](https://github.com/trinitysege?tab=repositories)
 
-This portfolio brings together 12 interactive and code-based projects that simulate practical work found in data annotation, AI evaluation, search and advertising relevance, transcription quality, content safety, chatbot testing, workflow automation, operations analytics and machine-learning development.
+My professional focus is building practical tools and repeatable workflows for reliable AI and data operations: annotation quality, AI response evaluation, search relevance, transcript QA and review automation.
 
-The applications are designed to make the work inspectable: open the live demo, try a sample task, inspect the output, and then review the source code, tests and project documentation.
+## Flagship platform: SignalBench
 
-> **Evidence and scope:** the projects are portfolio demonstrations, not claims of production deployment for an employer. Sample records are synthetic or illustrative. Where an application uses keyword rules, heuristics or a sample-trained model, that limitation is stated below and in its repository README.
+**[SignalBench — integrated desktop workbench and REST API](https://github.com/trinitysege/SignalBench)** brings several of these workflows into one lightweight Python application. It combines annotation support, response evaluation, search-ranking metrics, transcript checks, moderation triage, chatbot assertions, workflow routing, analytics and a compact ML baseline.
+
+- [Read the SignalBench README and setup guide](https://github.com/trinitysege/SignalBench#readme)
+- [View its actual desktop screenshot](https://github.com/trinitysege/SignalBench/blob/main/docs/screenshots/signalbench-desktop.webp)
+- [Inspect architecture and employer demo guide](https://github.com/trinitysege/SignalBench/tree/main/docs)
+
+SignalBench is the integrated centrepiece; the **12 specialist projects below** provide focused demonstrations of the component workflows, use cases and role-specific skills.
+
+The applications are designed to make the work inspectable: open a live demo, try a sample task, inspect the output, and then review the source code, tests and project documentation.
+
+> **Evidence and scope:** these are portfolio demonstrations, not claims of production deployment for an employer. Sample records are synthetic or illustrative. Where an application uses keyword rules, heuristics or a sample-trained model, that limitation is stated below and in its repository README.
 
 ## Start here
 
